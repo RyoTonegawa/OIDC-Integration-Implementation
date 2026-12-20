@@ -4,7 +4,8 @@
   "description": "OpenID Connect Handbook: Securing Regular Web Apps",
   "main": "index.js",
   "scripts": {
-    "start": "node src/server.js"
+    "start implicit": "node src/implicit_flow_server.js",
+    "start auth_code": "node src/auth_code_flow_server.js"
   },
   "keywords": [
     "OpenID Connect",
